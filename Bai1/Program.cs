@@ -17,7 +17,7 @@ namespace Bai1
             numbers.Add(74);
             numbers.Add(77);
 
-            Console.WriteLine("Cac so nguyen trong danh sach: ");
+            Console.WriteLine("Cac so nguyen trong danh sach: ");//
             foreach (int number in numbers)
             {
                 Console.Write(number + " ");
