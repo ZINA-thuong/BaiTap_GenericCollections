@@ -23,7 +23,7 @@ namespace Bai9
 
             for (int i = 0; i < n; i++)
             {
-                Console.WriteLine($"Nhap pt thu {i + 1}: ");
+                Console.WriteLine($"Nhap pt thu {i + 1}: ");//
                 numbers.Add(int.Parse(Console.ReadLine()));
             }
 
