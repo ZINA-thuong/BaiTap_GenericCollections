@@ -42,7 +42,7 @@ namespace Bai12
                     Console.WriteLine($"Khong tim thay sv trong danh sach!!");
                 
             }
-            Console.ReadLine();
+            Console.ReadLine();//
         }
     }
 }
