@@ -27,7 +27,7 @@ namespace Bai2
                 numbers.Add(int.Parse(Console.ReadLine()));
             }
 
-            // Tính tổng các phần tư trong mảng 
+            // Tính tổng các phần tư trong mảng //
             int sum = 0;
             foreach (int number in numbers)
             {
