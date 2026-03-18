@@ -31,7 +31,7 @@ namespace Bai13
 
             Console.WriteLine($"Tong so sv :{dem}");
 
-            Console.ReadLine();
+            Console.ReadLine();//
         }
     }
 }
