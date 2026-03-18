@@ -10,6 +10,7 @@ namespace Bai14
     {
         public class Student
         {
+            //thay đổi xíu thôi
             public int id;
             public String name;
         }
