@@ -12,7 +12,7 @@ namespace Bai3
         {
             List<int> numbers = new List<int>();
             //nhập pht
-            Console.Write("Nhap vao so luong phan tu : ");
+            Console.Write("Nhap vao so luong phan tu : ");//
             int n = int.Parse(Console.ReadLine());
 
             if (n <= 0)
